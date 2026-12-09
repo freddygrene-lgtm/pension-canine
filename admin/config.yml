@@ -38,6 +38,12 @@ collections:
           - {label: "Hébergement (une ligne par point)", name: "service_accommodation", widget: "text"}
           - {label: "Promenades (une ligne par point)", name: "service_walks", widget: "text"}
           - {label: "Soins et attention (une ligne par point)", name: "service_care", widget: "text"}
+          - {label: "Afficher la garderie canine", name: "daycare_enabled", widget: "boolean", default: true}
+          - {label: "Titre de la garderie", name: "daycare_title", widget: "string"}
+          - {label: "Description de la garderie", name: "daycare_description", widget: "text"}
+          - {label: "Tarif journée complète", name: "daycare_full_day_price", widget: "string"}
+          - {label: "Tarif demi-journée", name: "daycare_half_day_price", widget: "string"}
+          - {label: "Précision / réservation", name: "daycare_note", widget: "string"}
           - {label: "Description tarif 1 chien", name: "price_one_description", widget: "string"}
           - {label: "Description tarif 2 chiens", name: "price_two_description", widget: "string"}
           - {label: "Suppléments (une ligne par point)", name: "supplements_content", widget: "text"}
