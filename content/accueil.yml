@@ -1,6 +1,8 @@
 eyebrow: 📍 Le Val-Larrey · Côte-d'Or
 title: Pension Canine de La Prêlée
-description: Une pension familiale où le bien-être de votre chien est notre priorité.
+description: Pension canine familiale, hébergement et garderie à la journée. Un
+  accueil personnalisé dans un cadre naturel et verdoyant, pour le bien-être de
+  votre compagnon.
 reservation_message: >-
   **Pensez à réserver à l'avance !**
 
@@ -57,15 +59,6 @@ service_walks: >
   Dépenses physiques et stimulation olfactive
 
   Canicross (en option)
-daycare_enabled: true
-daycare_title: Garderie canine à la journée
-daycare_description: >-
-  Besoin de faire garder votre chien quelques heures ou pour une journée ?
-  La Pension Canine de La Prêlée propose un accueil sans nuitée, dans un cadre
-  familial et verdoyant, à la journée ou à la demi-journée.
-daycare_full_day_price: Sur demande
-daycare_half_day_price: Sur demande
-daycare_note: Sur réservation et après prise de contact.
 service_care: >
   Vous pouvez demander des photos et des nouvelles de votre chien pendant son
   séjour
@@ -73,6 +66,14 @@ service_care: >
   Clinique vétérinaire partenaire à 8 km
 
   Contact propriétaire en cas de besoin
+daycare_enabled: true
+daycare_title: Garderie canine à la journée
+daycare_description: Besoin de faire garder votre chien quelques heures ou pour
+  une journée ? La Pension Canine de La Prêlée propose un accueil sans nuitée,
+  dans un cadre familial et verdoyant, à la journée ou à la demi-journée.
+daycare_full_day_price: 15 euros
+daycare_half_day_price: 10 euros
+daycare_note: Sur réservation et après prise de contact.
 price_one_description: Hébergement en box individuel avec courette extérieure ombragée.
 price_two_description: Hébergement en box individuel avec courette extérieure ombragée.
 supplements_content: >
