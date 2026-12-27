@@ -80,8 +80,10 @@ daycare_description: Besoin de faire garder votre chien quelques heures ou pour
 daycare_full_day_price: 15 euros
 daycare_half_day_price: 10 euros
 daycare_note: Sur réservation et après prise de contact.
-price_one_description: Hébergement en box individuel avec courette extérieure ombragée.
-price_two_description: Hébergement en box individuel avec courette extérieure ombragée.
+price_one_description: Hébergement en box individuel avec courette extérieure
+  ombragée. (A compter du 1er mars 2027 le tarif sera de 17 euros).
+price_two_description: Hébergement en box individuel avec courette extérieure
+  ombragée. (A compter du 1er mars 2027 le tarif sera de 28 euros)
 supplements_content: >
   **Canicross : +1 € / km** — sur demande du propriétaire, jusqu'à 10 km.
 
