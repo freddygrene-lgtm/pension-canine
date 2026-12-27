@@ -673,8 +673,12 @@
           <span class="horaire-time" id="hours-weekdays">09h–12h · 14h–18h00</span>
         </div>
         <div class="horaire-row">
-          <span class="horaire-day" id="hours-weekend-label">Samedi → Dimanche</span>
+          <span class="horaire-day" id="hours-weekend-label">Samedi</span>
           <span class="horaire-time" id="hours-weekend">09h–11h · 15h–17h00</span>
+        </div>
+        <div class="horaire-row">
+          <span class="horaire-day" id="hours-sunday-label">Dimanche</span>
+          <span class="horaire-time" id="hours-sunday">16h00–17h30</span>
         </div>
       </div>
       <p style="margin-top:14px;font-size:0.85rem;color:var(--gris)"><span id="hours-note">Notre pension familiale accueille vos chiens tous les jours de l’année.</span></p>
@@ -1035,13 +1039,14 @@ ${message}`;
     if (description && page.description) description.textContent = page.description;
     if (page.hours_weekdays) document.getElementById('hours-weekdays').textContent = page.hours_weekdays;
     if (page.hours_weekend) document.getElementById('hours-weekend').textContent = page.hours_weekend;
+    if (page.hours_sunday) document.getElementById('hours-sunday').textContent = page.hours_sunday;
     if (page.hours_note) document.getElementById('hours-note').textContent = page.hours_note;
     if (Number.isFinite(Number(page.price_one_dog))) document.getElementById('price-one-dog').textContent = page.price_one_dog;
     if (Number.isFinite(Number(page.price_two_dogs))) document.getElementById('price-two-dogs').textContent = page.price_two_dogs;
     const txt = (id,v) => { const e=document.getElementById(id); if(e && v!=null) e.textContent=v; };
     const list = (id,v) => { const e=document.getElementById(id); if(e && v) e.innerHTML=v.split(/\r?\n/).filter(x=>x.trim()).map(x=>'<li>'+x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</li>').join(''); };
     const link = (id,v) => { const e=document.getElementById(id); if(e && v) e.href=v; };
-    txt('hours-weekdays-label',page.hours_weekdays_label); txt('hours-weekend-label',page.hours_weekend_label);
+    txt('hours-weekdays-label',page.hours_weekdays_label); txt('hours-weekend-label',page.hours_weekend_label); txt('hours-sunday-label',page.hours_sunday_label);
     list('conditions-content',page.conditions_content); list('service-accommodation',page.service_accommodation); list('service-walks',page.service_walks); list('service-care',page.service_care); list('supplements-content',page.supplements_content);
     const daycareCard = document.getElementById('service-daycare-card');
     if (daycareCard && page.daycare_enabled !== false) {
