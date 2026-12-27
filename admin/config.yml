@@ -27,13 +27,15 @@ collections:
               - {label: "Rouge", value: "red"}
           - {label: "Afficher le message", name: "show_message", widget: "boolean", default: true}
           - {label: "Horaires du lundi au vendredi", name: "hours_weekdays", widget: "string"}
-          - {label: "Horaires du samedi et dimanche", name: "hours_weekend", widget: "string"}
+          - {label: "Horaires du samedi", name: "hours_weekend", widget: "string"}
+          - {label: "Horaires du dimanche", name: "hours_sunday", widget: "string", required: false}
           - {label: "Texte sous les horaires", name: "hours_note", widget: "string"}
           - {label: "Tarif pour un chien (€ / jour)", name: "price_one_dog", widget: "number", value_type: "int", min: 0}
           - {label: "Tarif pour deux chiens (€ / jour)", name: "price_two_dogs", widget: "number", value_type: "int", min: 0}
 
           - {label: "Libellé jours semaine", name: "hours_weekdays_label", widget: "string"}
-          - {label: "Libellé week-end", name: "hours_weekend_label", widget: "string"}
+          - {label: "Libellé samedi", name: "hours_weekend_label", widget: "string"}
+          - {label: "Libellé dimanche", name: "hours_sunday_label", widget: "string", required: false}
           - {label: "Conditions d'accueil (une ligne par point)", name: "conditions_content", widget: "text"}
           - {label: "Hébergement (une ligne par point)", name: "service_accommodation", widget: "text"}
           - {label: "Promenades (une ligne par point)", name: "service_walks", widget: "text"}
