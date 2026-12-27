@@ -19,23 +19,29 @@ reservation_message: >-
   <!--StartFragment-->
 
 
-  🕒 **Nouveaux horaires à compter du 1er janvier 2027**
+  #### **Nouveautés 2027** 🐾
 
 
-  La pension canine sera fermée au public le ***dimanche après-midi***.
+  \* Pour une meilleure organisation et afin de consacrer plus de temps à vos loulous et à la pension, nos horaires d'accueil évoluent à partir du 1er janvier 2027. Retrouvez-les ci-dessous, uniquement sur rendez-vous.
 
 
-  Les arrivées et les départs seront organisés uniquement le matin, sur rendez-vous.
+  \* À partir du 1er mars 2027, nos tarifs seront de 17 € par jour pour un chien et 28 € par jour pour deux chiens. (les réservations déjà effectuées conservent le prix actuel).
 
 
-  Merci de votre compréhension.
+  \* Règlement en espèces ou par chèque (carte bancaire non acceptée).\
+
+  Merci de votre confiance et belle année à tous !
+
+
+  <!--EndFragment-->
 
 
   <!--EndFragment-->
 message_style: blue
 show_message: true
-hours_weekdays: "09h–12h · 14h–17h00 (heure d'hiver) "
-hours_weekend: 09h–11h · 15h–17h00
+hours_weekdays: 09h00–10h30 · 16h30-18h00
+hours_weekend: 09h–10h30
+hours_sunday: 16h00-17h30
 hours_note: Notre pension familiale accueille vos chiens tous les jours de l'année.
 price_one_dog: 15
 price_two_dogs: 25
