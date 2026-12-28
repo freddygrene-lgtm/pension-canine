@@ -34,9 +34,6 @@ reservation_message: >-
 
 
   <!--EndFragment-->
-
-
-  <!--EndFragment-->
 message_style: blue
 show_message: true
 hours_weekdays: 09h00–10h30 · 16h30-18h00
@@ -46,7 +43,8 @@ hours_note: Notre pension familiale accueille vos chiens tous les jours de l'ann
 price_one_dog: 15
 price_two_dogs: 25
 hours_weekdays_label: Lundi → Vendredi
-hours_weekend_label: Samedi → Dimanche
+hours_weekend_label: Samedi
+hours_sunday_label: Dimanche
 conditions_content: |
   Vaccins obligatoires : CHPPiLR, Pneumodog (C, H, P, L)
   Identification obligatoire (tatouage ou puce électronique)
@@ -58,12 +56,9 @@ service_accommodation: |
   Box individuels avec courettes extérieures ombragées
   Jouets et accessoires de couchage acceptés
   Site sous vidéosurveillance intérieure et extérieure
-service_walks: >
-  Balades quotidiennes au milieu des champs et des bois, selon les conditions
-  climatiques
-
+service_walks: |
+  Jeux au sein de la pension
   Dépenses physiques et stimulation olfactive
-
   Canicross (en option)
 service_care: >
   Vous pouvez demander des photos et des nouvelles de votre chien pendant son
